@@ -1,36 +1,160 @@
 {
-  "generadoEn": "2026-09-12T17:40:23.000Z",
+  "generadoEn": "2026-09-12T19:17:26.559Z",
   "titulares": [
     {
-      "titulo": "El Arzobispo preside la apertura del curso pastoral en la Catedral",
-      "url": "https://www.archisevilla.org/apertura-curso-pastoral-2026/",
-      "fecha": "2026-09-08T09:00:00.000Z",
-      "fuente": "Archidiócesis de Sevilla"
-    },
-    {
-      "titulo": "La provincia eclesiástica de Sevilla se prepara para el nuevo curso",
-      "url": "https://www.odisur.es/provincia-nuevo-curso-2026/",
-      "fecha": "2026-09-07T10:00:00.000Z",
+      "titulo": "La Diócesis de Huelva cuenta con dos nuevos diáconos",
+      "url": "https://odisur.es/huelva/la-diocesis-de-huelva-cuenta-con-dos-nuevos-diaconos/",
+      "fecha": "2026-09-12T11:01:17.000Z",
       "fuente": "ODISUR"
     },
     {
-      "titulo": "La Catedral acoge un concierto de música sacra este sábado",
-      "url": "https://www.catedraldesevilla.es/concierto-musica-sacra-septiembre/",
-      "fecha": "2026-09-05T18:00:00.000Z",
-      "fuente": "Catedral de Sevilla"
+      "titulo": "‘Educar personas capaces de salir al encuentro’, carta dominical del arzobispo de Sevilla (13-09-2026)",
+      "url": "https://www.archisevilla.org/educar-personas-capaces-de-salir-al-encuentro-carta-dominical-del-arzobispo-de-sevilla-13-09-2026/",
+      "fecha": "2026-09-12T08:00:17.000Z",
+      "fuente": "Archidiócesis de Sevilla"
     },
     {
-      "titulo": "Convocada la Jornada Mundial de Oración por la Conservación de la Creación",
-      "url": "https://www.archisevilla.org/jornada-oracion-creacion-2026/",
-      "fecha": "2026-09-01T08:30:00.000Z",
+      "titulo": "‘Educar personas capaces de salir al encuentro’, carta dominical del arzobispo de Sevilla (13-09-2026)",
+      "url": "https://odisur.es/sevilla/educar-personas-capaces-de-salir-al-encuentro-carta-dominical-del-arzobispo-de-sevilla-13-09-2026/",
+      "fecha": "2026-09-12T08:00:17.000Z",
+      "fuente": "ODISUR"
+    },
+    {
+      "titulo": "Antequera celebra a su patrona Santa Eufemia con triduo, procesión y la Misa más antigua de la diócesis",
+      "url": "https://odisur.es/malaga/antequera-celebra-a-su-patrona-santa-eufemia-con-triduo-procesion-y-la-misa-mas-antigua-de-la-diocesis/",
+      "fecha": "2026-09-12T07:16:00.000Z",
+      "fuente": "ODISUR"
+    },
+    {
+      "titulo": "COPE ESPEJO ALMERIA: Entrevistamos a Jose Gregrorio Rodríguez en la Víspera de su ordenación sacerdotal",
+      "url": "https://odisur.es/almeria/cope-espejo-almeria-entrevistamos-a-jose-gregrorio-rodriguez-en-la-vispera-de-su-ordenacion-sacerdotal/",
+      "fecha": "2026-09-12T06:52:43.000Z",
+      "fuente": "ODISUR"
+    },
+    {
+      "titulo": "Constitución de la Comisión Histórica y Archivística de la causa de beatificación de la Sierva de Dios Madre Luisa Sosa Fontenla",
+      "url": "https://odisur.es/huelva/constitucion-de-la-comision-historica-y-archivistica-de-la-causa-de-beatificacion-de-la-sierva-de-dios-madre-luisa-sosa-fontenla/",
+      "fecha": "2026-09-11T18:38:51.000Z",
+      "fuente": "ODISUR"
+    },
+    {
+      "titulo": "El lunes comenzarán las primeras perforaciones e inyecciones para mejorar el terreno de la iglesia del Sagrario",
+      "url": "https://odisur.es/malaga/el-lunes-comenzaran-las-primeras-perforaciones-e-inyecciones-para-mejorar-el-terreno-de-la-iglesia-del-sagrario/",
+      "fecha": "2026-09-11T18:11:00.000Z",
+      "fuente": "ODISUR"
+    },
+    {
+      "titulo": "Lecturas del XXIV Domingo del Tiempo Ordinario (ciclo A)",
+      "url": "https://www.archisevilla.org/lecturas-del-xxiv-domingo-del-tiempo-ordinario-ciclo-a/",
+      "fecha": "2026-09-11T15:00:22.000Z",
+      "fuente": "Archidiócesis de Sevilla"
+    },
+    {
+      "titulo": "Lecturas del XXIV Domingo del Tiempo Ordinario (ciclo A)",
+      "url": "https://odisur.es/sevilla/lecturas-del-xxiv-domingo-del-tiempo-ordinario-ciclo-a/",
+      "fecha": "2026-09-11T15:00:22.000Z",
+      "fuente": "ODISUR"
+    },
+    {
+      "titulo": "La Basílica de las Angustias y la parroquia de Corpus Christi, en “El Espejo”",
+      "url": "https://odisur.es/granada/la-basilica-de-las-angustias-y-la-parroquia-de-corpus-christi-en-el-espejo/",
+      "fecha": "2026-09-11T12:41:57.000Z",
+      "fuente": "ODISUR"
+    },
+    {
+      "titulo": "Celebrada la Eucaristía de inicio de curso con la UGR",
+      "url": "https://odisur.es/granada/celebrada-la-eucaristia-de-inicio-de-curso-con-la-ugr/",
+      "fecha": "2026-09-11T12:29:45.000Z",
+      "fuente": "ODISUR"
+    },
+    {
+      "titulo": "ARCHISEVILLA 7 días. Edición del 11-09-2026",
+      "url": "https://www.archisevilla.org/archisevilla-7-dias-edicion-del-11-09-2026/",
+      "fecha": "2026-09-11T12:24:50.000Z",
+      "fuente": "Archidiócesis de Sevilla"
+    },
+    {
+      "titulo": "ARCHISEVILLA 7 días. Edición del 11-09-2026",
+      "url": "https://odisur.es/sevilla/archisevilla-7-dias-edicion-del-11-09-2026/",
+      "fecha": "2026-09-11T12:24:50.000Z",
+      "fuente": "ODISUR"
+    },
+    {
+      "titulo": "Antonio Rodríguez Babío: «El patrimonio de la Iglesia es un legado que tenemos la obligación de conservar»",
+      "url": "https://www.archisevilla.org/antonio-rodriguez-babio-el-patrimonio-de-la-iglesia-es-un-legado-que-tenemos-la-obligacion-de-conservar/",
+      "fecha": "2026-09-11T11:00:12.000Z",
+      "fuente": "Archidiócesis de Sevilla"
+    },
+    {
+      "titulo": "El arzobispo preside la primera reunión del Cabildo Catedral en el inicio de curso",
+      "url": "https://www.archisevilla.org/el-arzobispo-preside-la-primera-reunion-del-cabildo-catedral-en-el-inicio-de-curso/",
+      "fecha": "2026-09-11T10:00:28.000Z",
+      "fuente": "Archidiócesis de Sevilla"
+    },
+    {
+      "titulo": "‘El Espejo de la Iglesia’ entrevista a Salvador Diánez, vicario de Pastoral Social y delegado de Migraciones",
+      "url": "https://www.archisevilla.org/el-espejo-de-la-iglesia-entrevista-a-salvador-dianez-vicario-de-pastoral-social-y-delegado-de-migraciones/",
+      "fecha": "2026-09-11T09:00:03.000Z",
+      "fuente": "Archidiócesis de Sevilla"
+    },
+    {
+      "titulo": "Educar personas capaces de salir al encuentro",
+      "url": "https://www.archisevilla.org/educar-personas-capaces-de-salir-al-encuentro-13-09-2026/",
+      "fecha": "2026-09-11T08:00:28.000Z",
+      "fuente": "Archidiócesis de Sevilla"
+    },
+    {
+      "titulo": "Evangelio del XXIV Domingo de Tiempo Ordinario (ciclo A) en Lengua de Signos Española",
+      "url": "https://www.archisevilla.org/evangelio-del-xxii-domingo-de-tiempo-ordinario-ciclo-a-en-lse-2026/",
+      "fecha": "2026-09-11T08:00:26.000Z",
+      "fuente": "Archidiócesis de Sevilla"
+    },
+    {
+      "titulo": "La Parroquia San Juan Pablo II acoge un encuentro sobre la justicia social y la infancia",
+      "url": "https://www.archisevilla.org/la-parroquia-san-juan-pablo-ii-acoge-un-encuentro-sobre-la-justicia-social-y-la-infancia/",
+      "fecha": "2026-09-11T08:00:15.000Z",
+      "fuente": "Archidiócesis de Sevilla"
+    },
+    {
+      "titulo": "Cursos Teen STAR de educación afectivo-sexual en Sevilla",
+      "url": "https://www.archisevilla.org/cursos-teen-star-de-educacion-afectivo-sexual-en-sevilla/",
+      "fecha": "2026-09-10T12:00:07.000Z",
       "fuente": "Archidiócesis de Sevilla"
     }
   ],
   "proximosActos": [
     {
-      "titulo": "Vigilia diocesana de oración por las vocaciones",
-      "url": "https://www.archisevilla.org/eventos/vigilia-vocaciones-2026/",
-      "fecha": "2026-09-20T19:00:00.000Z",
+      "titulo": "Coronación de la Virgen de los Dolores de Guillena",
+      "url": "https://www.archisevilla.org/evento/coronacion-de-la-virgen-de-los-dolores-de-guillena/",
+      "fecha": "2028-06-24T20:30:00.000Z",
+      "fuente": "Agenda — Archidiócesis de Sevilla",
+      "esAgenda": true
+    },
+    {
+      "titulo": "Coronación canónica de la Virgen de las Nieves de Olivares",
+      "url": "https://www.archisevilla.org/evento/coronacion-canonica-de-la-virgen-de-las-nieves-de-olivares/",
+      "fecha": "2028-04-29T00:00:00.000Z",
+      "fuente": "Agenda — Archidiócesis de Sevilla",
+      "esAgenda": true
+    },
+    {
+      "titulo": "Coronación de la Virgen de Los Remedios, de Los Palacios",
+      "url": "https://www.archisevilla.org/evento/coronacion-de-la-virgen-de-los-remedios-de-los-palacios/",
+      "fecha": "2027-10-23T00:00:00.000Z",
+      "fuente": "Agenda — Archidiócesis de Sevilla",
+      "esAgenda": true
+    },
+    {
+      "titulo": "Coronación canónica de la Virgen de Guaditoca",
+      "url": "https://www.archisevilla.org/evento/coronacion-canonica-de-la-virgen-de-guaditoca/",
+      "fecha": "2027-07-03T00:00:00.000Z",
+      "fuente": "Agenda — Archidiócesis de Sevilla",
+      "esAgenda": true
+    },
+    {
+      "titulo": "Coronación canónica de Ntra. Sra. del Amparo",
+      "url": "https://www.archisevilla.org/evento/coronacion-canonica-de-ntra-sra-del-amparo/",
+      "fecha": "2026-11-08T00:00:00.000Z",
       "fuente": "Agenda — Archidiócesis de Sevilla",
       "esAgenda": true
     }
