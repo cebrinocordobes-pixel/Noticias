@@ -1,6 +1,12 @@
 {
-  "generadoEn": "2026-09-14T12:28:05.142Z",
+  "generadoEn": "2026-09-14T13:24:38.112Z",
   "titulares": [
+    {
+      "titulo": "Monseñor Saiz: “La vida sacerdotal encuentra su alegría y su fecundidad cuando se entrega”",
+      "url": "https://www.archisevilla.org/monsenor-saiz-la-vida-sacerdotal-encuentra-su-alegria-y-su-fecundidad-cuando-se-entrega/",
+      "fecha": "2026-09-14T12:37:41.000Z",
+      "fuente": "Archidiócesis de Sevilla"
+    },
     {
       "titulo": "Presentación en Granada del libro “El Opus Dei sin filtros”",
       "url": "https://odisur.es/granada/presentacion-en-granada-del-libro-el-opus-dei-sin-filtros/",
@@ -14,15 +20,39 @@
       "fuente": "Archidiócesis de Sevilla"
     },
     {
+      "titulo": "La Pastoral de Sordos de Cádiz y Ceuta participa en el encuentro nacional de responsables de España",
+      "url": "https://odisur.es/cadiz-y-ceuta/la-pastoral-de-sordos-de-cadiz-y-ceuta-participa-en-el-encuentro-nacional-de-responsables-de-espana/",
+      "fecha": "2026-09-14T11:16:09.000Z",
+      "fuente": "ODISUR"
+    },
+    {
       "titulo": "“Salvar las humanitas es un deber cristiano”",
       "url": "https://odisur.es/granada/salvar-las-humanitas-es-un-deber-cristiano/",
       "fecha": "2026-09-14T11:09:51.000Z",
       "fuente": "ODISUR"
     },
     {
+      "titulo": "La Catedral de Cádiz celebra la Exaltación de la Santa Cruz con la mirada puesta en la vida de la diócesis",
+      "url": "https://odisur.es/cadiz-y-ceuta/la-catedral-de-cadiz-celebra-la-exaltacion-de-la-santa-cruz-con-la-mirada-puesta-en-la-vida-de-la-diocesis/",
+      "fecha": "2026-09-14T10:58:14.000Z",
+      "fuente": "ODISUR"
+    },
+    {
+      "titulo": "El Cabildo Catedral de Cádiz recibe la donación de la obra «Cristo del Apocalipsis y los Evangelistas»",
+      "url": "https://odisur.es/cadiz-y-ceuta/el-cabildo-catedral-de-cadiz-recibe-la-donacion-de-la-obra-cristo-del-apocalipsis-y-los-evangelistas/",
+      "fecha": "2026-09-14T10:52:15.000Z",
+      "fuente": "ODISUR"
+    },
+    {
       "titulo": "El Cabildo reduce un 15,4% la huella de carbono de la Mezquita-Catedral en un año",
       "url": "https://odisur.es/cordoba/el-cabildo-reduce-un-154-la-huella-de-carbono-de-la-mezquita-catedral-en-un-ano/",
       "fecha": "2026-09-14T10:40:54.000Z",
+      "fuente": "ODISUR"
+    },
+    {
+      "titulo": "La Hermandad del Silencio y Cáritas de San Agustín buscan cien mecenas para apoyar a mujeres víctimas de trata",
+      "url": "https://odisur.es/almeria/la-hermandad-del-silencio-y-caritas-de-san-agustin-buscan-cien-mecenas-para-apoyar-a-mujeres-victimas-de-trata/",
+      "fecha": "2026-09-14T10:35:44.000Z",
       "fuente": "ODISUR"
     },
     {
@@ -68,30 +98,6 @@
       "fuente": "Archidiócesis de Sevilla"
     },
     {
-      "titulo": "Picota recibe con alegría a su nuevo párroco, Jesús María Moriana",
-      "url": "https://odisur.es/cordoba/picota-recibe-con-alegria-a-su-nuevo-parroco-jesus-maria-moriana/",
-      "fecha": "2026-09-14T07:39:18.000Z",
-      "fuente": "ODISUR"
-    },
-    {
-      "titulo": "Benahadux pondrá en marcha un grupo parroquial para acompañar a personas en duelo",
-      "url": "https://odisur.es/almeria/benahadux-pondra-en-marcha-un-grupo-parroquial-para-acompanar-a-personas-en-duelo/",
-      "fecha": "2026-09-14T07:19:06.000Z",
-      "fuente": "ODISUR"
-    },
-    {
-      "titulo": "Lunes, 14 de septiembre de 2026",
-      "url": "https://odisur.es/cordoba/lunes-14-de-septiembre-de-2026/",
-      "fecha": "2026-09-14T07:05:34.000Z",
-      "fuente": "ODISUR"
-    },
-    {
-      "titulo": "La HOAC de Córdoba comienza el curso con un retiro espiritual",
-      "url": "https://odisur.es/cordoba/la-hoac-de-cordoba-comienza-el-curso-con-un-retiro-espiritual/",
-      "fecha": "2026-09-14T06:54:25.000Z",
-      "fuente": "ODISUR"
-    },
-    {
       "titulo": "Gerena expresa su amor y gratitud a María con la coronación canónica de la Virgen de la Sangre",
       "url": "https://www.archisevilla.org/gerena-expresa-su-amor-y-gratitud-a-maria-con-la-coronacion-canonica-de-la-virgen-de-la-sangre/",
       "fecha": "2026-09-13T07:06:21.000Z",
@@ -113,12 +119,6 @@
       "titulo": "ARCHISEVILLA 7 días. Edición del 11-09-2026",
       "url": "https://www.archisevilla.org/archisevilla-7-dias-edicion-del-11-09-2026/",
       "fecha": "2026-09-11T12:24:50.000Z",
-      "fuente": "Archidiócesis de Sevilla"
-    },
-    {
-      "titulo": "Antonio Rodríguez Babío: «El patrimonio de la Iglesia es un legado que tenemos la obligación de conservar»",
-      "url": "https://www.archisevilla.org/antonio-rodriguez-babio-el-patrimonio-de-la-iglesia-es-un-legado-que-tenemos-la-obligacion-de-conservar/",
-      "fecha": "2026-09-11T11:00:12.000Z",
       "fuente": "Archidiócesis de Sevilla"
     }
   ],
